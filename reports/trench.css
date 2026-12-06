@@ -1,0 +1,68 @@
+/* Trench Report theme: black and gold, the Family. Builds on /capo/static/site.css (fonts, nav, buttons). */
+.tr{--gold:#d4af37;--gold2:#f2d27a;--red:#d94141;--amber:#e0902a;--cream:#efe9da;--mut:#aaa493;--card:rgba(255,255,255,.035)}
+body.tr{color:var(--cream);background:radial-gradient(900px 520px at 50% -60px,rgba(212,175,55,.22),transparent 70%),radial-gradient(760px 560px at 0% 100%,rgba(30,90,50,.25),transparent 70%),#050605;background-attachment:fixed}
+.tr .wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.tr main{padding:34px 0 40px}
+.tr .eyebrow{font-family:Inter,system-ui,sans-serif;font-size:12.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.tr h1.big{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:clamp(64px,13vw,150px);line-height:.92;margin:0;
+ background:linear-gradient(180deg,#fff3c4,#f2d27a 40%,#c9a227);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.01em}
+.tr h1.big small{font-size:.4em;letter-spacing:.04em}
+.tr .lede{font-size:clamp(18px,2.4vw,24px);max-width:760px;color:var(--cream);margin:12px 0 4px;line-height:1.35}
+.tr .lede b{color:var(--gold2)}
+.tr .sub{color:var(--mut);font-size:15px;max-width:760px;line-height:1.55}
+.tr h2{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:clamp(34px,5vw,52px);letter-spacing:.03em;margin:52px 0 6px;color:var(--cream)}
+.tr h2 span{color:var(--gold)}
+.tr .rule{height:1px;margin:10px 0 22px;background:linear-gradient(90deg,var(--gold),rgba(212,175,55,.05));position:relative}
+.tr .rule::after{content:"";position:absolute;left:0;top:-4px;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.tr .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 0}
+.tr .stat{border:1px solid rgba(212,175,55,.3);border-radius:16px;padding:16px 18px;background:var(--card);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+.tr .stat b{display:block;font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:46px;line-height:1;color:var(--cream)}
+.tr .stat i{display:block;font-style:normal;font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.tr .stat.red b{color:#ff7b7b}.tr .stat.gold b{color:var(--gold2)}
+.tr .note{border-left:3px solid var(--gold);padding:10px 16px;margin:22px 0 0;color:var(--mut);font-size:14.5px;background:rgba(212,175,55,.05);border-radius:0 12px 12px 0}
+.tr .bars{display:grid;gap:12px}
+.tr .bar{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) 44px;align-items:center;gap:14px;font-size:15px}
+.tr .bar .t{height:12px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.tr .bar .t i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#8a6d12,var(--gold),var(--gold2))}
+.tr .bar b{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:24px;color:var(--gold2);text-align:right}
+.tr .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.tr .coin{border:1px solid rgba(212,175,55,.22);border-radius:18px;padding:18px 18px 16px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));position:relative}
+.tr .coin.marked{border-color:rgba(217,65,65,.5)}.tr .coin.smells{border-color:rgba(224,144,42,.5)}
+.tr .coin h3{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:38px;line-height:1;margin:0;color:var(--cream);padding-right:150px;overflow-wrap:anywhere}
+.tr .chip{position:absolute;top:16px;right:16px;font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:16px;letter-spacing:.1em;padding:4px 10px 2px;border-radius:8px;border:2px solid;transform:rotate(2.5deg)}
+.tr .chip.marked{color:#ff6b6b;border-color:#d94141;background:rgba(217,65,65,.12)}
+.tr .chip.smells{color:#f0a444;border-color:#e0902a;background:rgba(224,144,42,.12)}
+.tr .chip.clean{color:var(--gold2);border-color:var(--gold);background:rgba(212,175,55,.12)}
+.tr .kv{display:flex;gap:16px;margin:10px 0 10px;color:var(--mut);font-size:13.5px;flex-wrap:wrap}
+.tr .kv b{color:var(--cream);font-weight:600}
+.tr ul.why{margin:0;padding:0;list-style:none;display:grid;gap:5px;font-size:14.5px}
+.tr ul.why li{padding-left:22px;position:relative;line-height:1.4}
+.tr ul.why li::before{content:"";position:absolute;left:2px;top:.55em;width:11px;height:2px;background:var(--red);transform:rotate(45deg)}
+.tr ul.why li::after{content:"";position:absolute;left:2px;top:.55em;width:11px;height:2px;background:var(--red);transform:rotate(-45deg)}
+.tr .lk{margin-top:12px;display:flex;gap:14px;font-size:13px}
+.tr .lk a{color:var(--gold2);text-decoration:none;border-bottom:1px solid rgba(212,175,55,.4)}
+.tr .tbl{overflow-x:auto;border:1px solid rgba(212,175,55,.22);border-radius:18px;background:var(--card)}
+.tr table{width:100%;border-collapse:collapse;font-size:15px}
+.tr th{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);text-align:left;padding:14px 16px;border-bottom:1px solid rgba(212,175,55,.3)}
+.tr td{padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.06);vertical-align:middle}
+.tr tr:last-child td{border-bottom:0}
+.tr td.num,.tr th.num{text-align:right;white-space:nowrap}
+.tr td .s{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-size:26px;letter-spacing:.02em;color:var(--cream)}
+.tr td a{color:var(--gold2);text-decoration:none;font-size:12.5px;margin-left:10px;border-bottom:1px solid rgba(212,175,55,.35)}
+.tr .labcard{margin-top:12px;border:1px solid rgba(212,175,55,.3);border-radius:18px;padding:22px 24px;background:linear-gradient(135deg,rgba(212,175,55,.10),rgba(255,255,255,.02));font-size:18px;line-height:1.5}
+.tr .labcard a{color:var(--gold2)}
+.tr .cta{margin:54px 0 0;text-align:center;border:1px solid rgba(212,175,55,.4);border-radius:22px;padding:34px 22px;background:radial-gradient(600px 220px at 50% 0,rgba(212,175,55,.16),transparent 70%),var(--card)}
+.tr .cta h2{margin:0 0 8px}
+.tr .cta .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.tr .fine{color:#8f8a79;font-size:12.5px;line-height:1.6;max-width:900px}
+.tr .fine .mono{font-size:.95em}
+.tr .legend{color:var(--mut);font-size:13.5px;margin:10px 0 0}
+.tr .rows{display:grid;gap:10px}
+.tr .rowlink{display:grid;grid-template-columns:150px 1fr 90px;align-items:center;gap:16px;padding:14px 18px;border:1px solid rgba(212,175,55,.22);border-radius:14px;background:var(--card);text-decoration:none;color:var(--cream)}
+.tr .rowlink:hover{border-color:var(--gold)}
+.tr .rowlink b{font-family:'Bebas Neue','Bebas Fallback',Impact,sans-serif;font-weight:400;font-size:26px;color:var(--gold2)}
+.tr .rowlink .t{height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.tr .rowlink .t i{display:block;height:100%;background:linear-gradient(90deg,#8a6d12,var(--gold2))}
+.tr .rowlink span{color:var(--mut);font-size:14px;text-align:right}
+.tr footer.tf{border-top:1px solid rgba(212,175,55,.2);margin-top:60px;padding:28px 0 46px}
+@media(max-width:760px){.tr .stats{grid-template-columns:repeat(2,1fr)}.tr .bar{grid-template-columns:1fr 44px}.tr .bar .t{grid-column:1/3;grid-row:2}.tr .rowlink{grid-template-columns:1fr 70px}.tr .rowlink .t{display:none}.tr .coin h3{font-size:34px}}

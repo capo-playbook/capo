@@ -1,19 +1,15 @@
 {
- "date": "2026-12-08",
- "evaluated": 32,
- "failed": 22,
- "passed": 10,
- "fail_pct": 69,
- "candidates": 58,
- "too_thin": 25,
+ "date": "2026-12-09",
+ "evaluated": 39,
+ "failed": 23,
+ "passed": 16,
+ "fail_pct": 59,
+ "candidates": 65,
+ "too_thin": 18,
  "top_flags": [
   [
    "Liquidity too thin (under $20k)",
    9
-  ],
-  [
-   "Top 10 holders own too much of the supply",
-   5
   ],
   [
    "Top 10 wallets hold near-identical amounts (bundle-like pattern)",
@@ -24,9 +20,13 @@
    4
   ],
   [
-   "One wallet owns over 10% of supply",
+   "Too new (under 3 hours old)",
    4
+  ],
+  [
+   "Creator wallet still holds a large share",
+   3
   ]
  ],
- "generated_utc": "2026-12-08T06:27:58Z"
+ "generated_utc": "2026-12-10T05:03:50Z"
 }

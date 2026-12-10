@@ -1,26 +1,26 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "evaluated": 39,
  "failed": 23,
  "passed": 16,
  "fail_pct": 59,
- "candidates": 65,
- "too_thin": 18,
+ "candidates": 60,
+ "too_thin": 15,
  "top_flags": [
   [
    "Liquidity too thin (under $20k)",
-   9
+   10
   ],
   [
-   "Top 10 wallets hold near-identical amounts (bundle-like pattern)",
-   5
+   "Too new (under 3 hours old)",
+   6
   ],
   [
    "Linked insider wallets hold too much",
    4
   ],
   [
-   "Too new (under 3 hours old)",
+   "Top 10 wallets hold near-identical amounts (bundle-like pattern)",
    4
   ],
   [
@@ -28,5 +28,5 @@
    3
   ]
  ],
- "generated_utc": "2026-12-10T05:03:50Z"
+ "generated_utc": "2026-12-10T06:17:41Z"
 }

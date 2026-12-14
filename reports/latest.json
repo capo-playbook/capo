@@ -1,32 +1,32 @@
 {
- "date": "2026-12-13",
- "evaluated": 29,
- "failed": 14,
- "passed": 15,
- "fail_pct": 48,
- "candidates": 56,
- "too_thin": 20,
+ "date": "2026-12-14",
+ "evaluated": 32,
+ "failed": 20,
+ "passed": 12,
+ "fail_pct": 62,
+ "candidates": 60,
+ "too_thin": 21,
  "top_flags": [
   [
    "Liquidity too thin (under $20k)",
    8
   ],
   [
-   "One wallet owns over 10% of supply",
+   "Top 10 holders own too much of the supply",
+   6
+  ],
+  [
+   "Too new (under 3 hours old)",
+   5
+  ],
+  [
+   "Top 10 wallets hold near-identical amounts (bundle-like pattern)",
    5
   ],
   [
    "Linked insider wallets hold too much",
    4
-  ],
-  [
-   "Top 10 holders own too much of the supply",
-   3
-  ],
-  [
-   "RugCheck danger-level flag",
-   2
   ]
  ],
- "generated_utc": "2026-12-13T06:29:00Z"
+ "generated_utc": "2026-12-14T06:29:45Z"
 }
